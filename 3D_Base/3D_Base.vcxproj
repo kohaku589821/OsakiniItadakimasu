@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{d5465233-924a-4459-80f4-7de96932671f}</ProjectGuid>
+    <RootNamespace>My3DBase</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>$(IncludePath);$(DXSDK_DIR)Include</IncludePath>
+    <LibraryPath>$(DXSDK_DIR)Lib\x64;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <IncludePath>$(IncludePath);$(DXSDK_DIR)Include</IncludePath>
+    <LibraryPath>$(DXSDK_DIR)Lib\x64;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)Source;Source\Effekseer\include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)Source;Source\Effekseer\include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ForcedIncludeFiles>stdafx.h</ForcedIncludeFiles>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)Source;Source\Effekseer\include</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>Source\Effekseer\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ForcedIncludeFiles>stdafx.h</ForcedIncludeFiles>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)Source;Source\Effekseer\include</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>Source\Effekseer\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\BoundingSphere\CBoundingSphere.cpp" />
+    <ClCompile Include="Source\Effect\Effect.cpp" />
+    <ClCompile Include="Source\Effect\Effect2D.cpp" />
+    <ClCompile Include="Source\GameObject\CGameObject.cpp" />
+    <ClCompile Include="Source\GameObject\SpriteObject\CSpriteObject.cpp" />
+    <ClCompile Include="Source\GameObject\StaticMeshObject\CStaticMeshObject.cpp" />
+    <ClCompile Include="Source\GameObject\StaticMeshObjObject\CStaticMeshObjObject.cpp" />
+    <ClCompile Include="Source\GameObject\UIObject\CUIObject.cpp" />
+    <ClCompile Include="Source\GameScene\CGameScene.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneGameMain\ButtonMashBattleUI\CButtonMashBattleUI.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneGameMain\CGameSceneGameMain.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneGameMain\CollisionManager\CCollisionManager.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneGameMain\GameStartIntro\GameStartIntro.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneGameMain\IngredientsGetEffect\IngredientsGetEffect.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneGameMain\IngredientsGetEffect\IngredientsGetEffectManager.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneGameMain\IngredientsManager\CIngredientsmanager.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneGameMain\Ingredients\CIngredients.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneGameMain\Nabe\CNabe.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneGameMain\PauseUI\CPauseUI.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneGameMain\Timer\CTimer.cpp" />
+    <ClCompile Include="Source\GameScene\GameScenePlayerSetup\CGameScenePlayerSetup.cpp" />
+    <ClCompile Include="Source\GameScene\GameScenePlayerSetup\CharacterUI\CCharacterUI.cpp" />
+    <ClCompile Include="Source\GameScene\GameScenePlayerSetup\GameRdyUI\CGameRdyUI.cpp" />
+    <ClCompile Include="Source\GameScene\GameScenePlayerSetup\PlayerSetupUI\CPlayerSetupUI.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneResult\CGameSceneResult.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneResult\ResultUI\CResultUI.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneWinnerResult\WinnerResultFood\CWinnerResultFavoriteFood.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneTitleSequence\CGameSceneTitleSequence.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneTitleSequence\TitleChopsticks\CTitleChopsticks.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneTitle\CGameSceneTitle.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneTitle\TitleUI\CTitleUI.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneWinnerResult\CGameSceneWinnerResult.cpp" />
+    <ClCompile Include="Source\GameScene\GameSceneWinnerResult\WinnerResultUI\CWinnerResultUI.cpp" />
+    <ClCompile Include="Source\Game\CCamera.cpp" />
+    <ClCompile Include="Source\Game\CGame.cpp" />
+    <ClCompile Include="Source\JsonFileIO\JsonFileIO.cpp" />
+    <ClCompile Include="Source\Main\CMain.cpp" />
+    <ClCompile Include="Source\Player\CPlayer.cpp" />
+    <ClCompile Include="Source\Player\PlayerParalysisUI\CPlayerParalysisUI.cpp" />
+    <ClCompile Include="Source\Player\PlayerUI\CPlayerUI.cpp" />
+    <ClCompile Include="Source\ResultDataManager\CResultDataManager.cpp" />
+    <ClCompile Include="Source\ResultDataManager\PlayerTitle\CPlayerTitle.cpp" />
+    <ClCompile Include="Source\SceneChange\CSceneChange.cpp" />
+    <ClCompile Include="Source\SceneChange\SceneTransitionRenderer\CSceneTransitionRenderer.cpp" />
+    <ClCompile Include="Source\SceneChange\SceneTransitionRenderer\FadeSceneTransition\CFadeSceneTransition.cpp" />
+    <ClCompile Include="Source\SceneChange\SceneTransitionRenderer\FUSUMASceneTransition\CFUSUMASceneTransition.cpp" />
+    <ClCompile Include="Source\SceneChange\SceneTransitionRenderer\SceneTransition\CSceneTransition.cpp" />
+    <ClCompile Include="Source\SoundManager\CSoundManager.cpp" />
+    <ClCompile Include="Source\SoundManager\Sound\CSound.cpp" />
+    <ClCompile Include="Source\SpriteManager\CSpriteManager.cpp" />
+    <ClCompile Include="Source\SpriteManager\DebugText\CDebugText.cpp" />
+    <ClCompile Include="Source\SpriteManager\Sprite2D\CSprite2D.cpp" />
+    <ClCompile Include="Source\SpriteManager\Sprite3D\CSprite3D.cpp" />
+    <ClCompile Include="Source\SpriteManager\SpriteBlock\CSpriteBlock.cpp" />
+    <ClCompile Include="Source\SpriteManager\SpriteTriangle\CSpriteTriangle.cpp" />
+    <ClCompile Include="Source\SpriteManager\StaticMesh\CStaticMesh.cpp" />
+    <ClCompile Include="Source\SpriteManager\StaticObjMesh\CStaticObjMesh.cpp" />
+    <ClCompile Include="Source\SpriteManager\StaticObjMesh\CStaticObjMeshOld.cpp" />
+    <ClCompile Include="Source\stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Source\System\DirectX\CDirectX11.cpp" />
+    <ClCompile Include="Source\System\DirectX\CDirectX9.cpp" />
+    <ClCompile Include="Source\System\Global\Global.cpp" />
+    <ClCompile Include="Source\System\RawInput\RawInput.cpp" />
+    <ClCompile Include="Source\System\WinMain.cpp" />
+    <ClCompile Include="Source\System\XInput\CXInput.cpp" />
+    <ClCompile Include="Source\XAudio2\AudioLoaderMp3.cpp" />
+    <ClCompile Include="Source\XAudio2\XAudio2.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Source\BoundingSphere\CBoundingSphere.h" />
+    <ClInclude Include="Source\Effect\Effect.h" />
+    <ClInclude Include="Source\Effect\Effect2D.h" />
+    <ClInclude Include="Source\GameObject\CGameObject.h" />
+    <ClInclude Include="Source\GameObject\SpriteObject\CSpriteObject.h" />
+    <ClInclude Include="Source\GameObject\StaticMeshObject\CStaticMeshObject.h" />
+    <ClInclude Include="Source\GameObject\StaticMeshObjObject\CStaticMeshObjObject.h" />
+    <ClInclude Include="Source\GameObject\UIObject\CUIObject.h" />
+    <ClInclude Include="Source\GameScene\CGameScene.h" />
+    <ClInclude Include="Source\GameScene\GameSceneGameMain\ButtonMashBattleUI\CButtonMashBattleUI.h" />
+    <ClInclude Include="Source\GameScene\GameSceneGameMain\CGameSceneGameMain.h" />
+    <ClInclude Include="Source\GameScene\GameSceneGameMain\CollisionManager\CCollisionManager.h" />
+    <ClInclude Include="Source\GameScene\GameSceneGameMain\GameStartIntro\GameStartIntro.h" />
+    <ClInclude Include="Source\GameScene\GameSceneGameMain\IngredientsGetEffect\IngredientsGetEffect.h" />
+    <ClInclude Include="Source\GameScene\GameSceneGameMain\IngredientsGetEffect\IngredientsGetEffectManager.h" />
+    <ClInclude Include="Source\GameScene\GameSceneGameMain\IngredientsManager\CIngredientsmanager.h" />
+    <ClInclude Include="Source\GameScene\GameSceneGameMain\Ingredients\CIngredients.h" />
+    <ClInclude Include="Source\GameScene\GameSceneGameMain\Nabe\CNabe.h" />
+    <ClInclude Include="Source\GameScene\GameSceneGameMain\PauseUI\CPauseUI.h" />
+    <ClInclude Include="Source\GameScene\GameSceneGameMain\Timer\CTimer.h" />
+    <ClInclude Include="Source\GameScene\GameScenePlayerSetup\CGameScenePlayerSetup.h" />
+    <ClInclude Include="Source\GameScene\GameScenePlayerSetup\CharacterUI\CCharacterUI.h" />
+    <ClInclude Include="Source\GameScene\GameScenePlayerSetup\GameRdyUI\CGameRdyUI.h" />
+    <ClInclude Include="Source\GameScene\GameScenePlayerSetup\PlayerSetupUI\CPlayerSetupUI.h" />
+    <ClInclude Include="Source\GameScene\GameSceneResult\CGameSceneResult.h" />
+    <ClInclude Include="Source\GameScene\GameSceneResult\ResultUI\CResultUI.h" />
+    <ClInclude Include="Source\GameScene\GameSceneWinnerResult\WinnerResultFood\CWinnerResultFavoriteFood.h" />
+    <ClInclude Include="Source\GameScene\GameSceneTitleSequence\CGameSceneTitleSequence.h" />
+    <ClInclude Include="Source\GameScene\GameSceneTitleSequence\TitleChopsticks\CTitleChopsticks.h" />
+    <ClInclude Include="Source\GameScene\GameSceneTitle\CGameSceneTitle.h" />
+    <ClInclude Include="Source\GameScene\GameSceneTitle\TitleUI\CTitleUI.h" />
+    <ClInclude Include="Source\GameScene\GameSceneWinnerResult\CGameSceneWinnerResult.h" />
+    <ClInclude Include="Source\GameScene\GameSceneWinnerResult\WinnerResultUI\CWinnerResultUI.h" />
+    <ClInclude Include="Source\Game\CCamera.h" />
+    <ClInclude Include="Source\Game\CGame.h" />
+    <ClInclude Include="Source\Game\enScene.h" />
+    <ClInclude Include="Source\JsonFileIO\json.hpp" />
+    <ClInclude Include="Source\JsonFileIO\JsonFileIO.h" />
+    <ClInclude Include="Source\JsonFileIO\magic_enum.hpp" />
+    <ClInclude Include="Source\Main\CMain.h" />
+    <ClInclude Include="Source\Player\CPlayer.h" />
+    <ClInclude Include="Source\Player\PlayerParalysisUI\CPlayerParalysisUI.h" />
+    <ClInclude Include="Source\Player\PlayerUI\CPlayerUI.h" />
+    <ClInclude Include="Source\ResultDataManager\CResultDataManager.h" />
+    <ClInclude Include="Source\ResultDataManager\PlayerTitle\CPlayerTitle.h" />
+    <ClInclude Include="Source\SceneChange\CSceneChange.h" />
+    <ClInclude Include="Source\SceneChange\SceneTransitionRenderer\CSceneTransitionRenderer.h" />
+    <ClInclude Include="Source\SceneChange\SceneTransitionRenderer\FadeSceneTransition\CFadeSceneTransition.h" />
+    <ClInclude Include="Source\SceneChange\SceneTransitionRenderer\FUSUMASceneTransition\CFUSUMASceneTransition.h" />
+    <ClInclude Include="Source\SceneChange\SceneTransitionRenderer\SceneTransition\CSceneTransition.h" />
+    <ClInclude Include="Source\SoundManager\CSoundManager.h" />
+    <ClInclude Include="Source\SoundManager\Sound\CSound.h" />
+    <ClInclude Include="Source\SpriteManager\CSpriteManager.h" />
+    <ClInclude Include="Source\SpriteManager\DebugText\CDebugText.h" />
+    <ClInclude Include="Source\SpriteManager\Sprite2D\CSprite2D.h" />
+    <ClInclude Include="Source\SpriteManager\Sprite3D\CSprite3D.h" />
+    <ClInclude Include="Source\SpriteManager\SpriteBlock\CSpriteBlock.h" />
+    <ClInclude Include="Source\SpriteManager\SpriteTriangle\CSpriteTriangle.h" />
+    <ClInclude Include="Source\SpriteManager\StaticMesh\CStaticMesh.h" />
+    <ClInclude Include="Source\SpriteManager\StaticObjMesh\CStaticObjMesh.h" />
+    <ClInclude Include="Source\SpriteManager\StaticObjMesh\CStaticObjMeshOld.h" />
+    <ClInclude Include="Source\SpriteManager\StaticObjMesh\tiny_obj_loader.h" />
+    <ClInclude Include="Source\stdafx.h" />
+    <ClInclude Include="Source\System\DirectX\CDirectX11.h" />
+    <ClInclude Include="Source\System\DirectX\CDirectX9.h" />
+    <ClInclude Include="Source\System\Global\Global.h" />
+    <ClInclude Include="Source\System\MyMacro.h" />
+    <ClInclude Include="Source\System\RawInput\RawInput.h" />
+    <ClInclude Include="Source\System\XInput\CXInput.h" />
+    <ClInclude Include="Source\XAudio2\AudioLoaderMp3.h" />
+    <ClInclude Include="Source\XAudio2\XAudio2.h" />
+    <ClInclude Include="Source\XAudio2\XAudio2Memo.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Data\Shader\DebugText.hlsl">
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="Data\Shader\Sprite2D.hlsl">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+      </ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+      </ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+      </ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+      </ExcludedFromBuild>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="Data\Shader\Sprite3D.hlsl">
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="Data\Shader\StaticMesh.hlsl">
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">5.0</ShaderModel>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">5.0</ShaderModel>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <EntryPointName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">VS_Main</EntryPointName>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="LICENSE.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Natvis Include="..\nlohmann_json.natvis" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
